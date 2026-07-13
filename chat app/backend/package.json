@@ -4,7 +4,7 @@
   "type": "module",
   "main": "main.js",
   "scripts": {
-    "start": "nodemon main.jsx",
+    "start": "node init && nodemon main.jsx",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
